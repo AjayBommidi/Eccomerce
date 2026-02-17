@@ -240,24 +240,24 @@
 // switch case statements
 
 
-switch(true){
-    case :
+// switch(true){
+//     case :
 
-    break;
-    case :
+//     break;
+//     case :
 
-    break;
-    case :
+//     break;
+//     case :
 
-    break;
-    case :
+//     break;
+//     case :
 
-    break;
-    case:
+//     break;
+//     case:
 
-    break;
-    default:
+//     break;
+//     default:
         
-        break;
+//         break;
 
-}
+// }
